@@ -67,9 +67,9 @@ const db = getFirestore(app);
 // ID del administrador maestro.
 // IMPORTANTE: cambia este correo por el del dueño de Vínculo Kronos. Quien se registre
 // con este correo recibe el rol "admin" en Firestore (colección "users").
-const ADMIN_EMAIL = "perfumes.luisito@gmail.com";
+const ADMIN_EMAIL = "aaron.1917@hotmail.com";
 // Correos que la interfaz reconoce como administrador.
-const ADMIN_EMAILS = [ADMIN_EMAIL, "perfumes.luisito@gmail.com"];
+const ADMIN_EMAILS = [ADMIN_EMAIL, "aaron.1917@hotmail.com"];
 
 /* ==========================================================================
    MÓDULO: AUTENTICACIÓN
